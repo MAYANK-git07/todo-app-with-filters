@@ -62,7 +62,7 @@ No additional dependencies or installation are required.
 5. Delete individual tasks or clear all completed tasks.
 6. Your tasks are stored in browser LocalStorage.
 
-# 📝 live demo
+🔗 Live Demo
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://MAYANK-git07.github.io/todo-app-with-filters/)
 
