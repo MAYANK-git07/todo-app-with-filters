@@ -1,7 +1,5 @@
 # 📝 Todo App with Filters
-# 📝 Todo App with Filters
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://MAYANK-git07.github.io/todo-app-with-filters/)
 A simple and responsive Todo List application built using **HTML, CSS, and JavaScript**. This application helps users manage daily tasks with completion tracking, task filters, and browser LocalStorage persistence.
 
 ## ✨ Features
@@ -63,6 +61,10 @@ No additional dependencies or installation are required.
 4. Use All, Active, or Completed filters to organize tasks.
 5. Delete individual tasks or clear all completed tasks.
 6. Your tasks are stored in browser LocalStorage.
+
+# 📝 live demo
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://MAYANK-git07.github.io/todo-app-with-filters/)
 
 ## 👨‍💻 Author
 
